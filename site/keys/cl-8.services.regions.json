@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.services.regions@dinis",
+  "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+  "status": "active",
+  "fingerprint": "sha256:84d37c39e335b7f4",
+  "signing_fingerprint": "sha256:678eeadb08dc76dc",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBGJT9/1uy0i/zZQAktwCd4LJCqYRzm4o02P3fQE0gdNKf1SIUMdNV2NuVrtcRPvG/C4MXqZ9o8sXjxJnDbK29bs=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAjQQq3qNXLEP3tvcAO5dL\n4FNSX59Y5W/VpC0m/GtH8XhZDynt7YzgfEHtfsYUA1wjXCJvKtvR7wPatDTmhase\ncw0bEhiZyq+hTdDM/wt2w2xSzP9MLtpUUFA8kAX4t4yFY0df172J37ThfJXF/NnO\nFzQbXdKPhMZwauXDw2LLmZur7U72dnCMvyt2faV/8A4X7TVH3Akmcq47j08xKLIe\nHxDEGhayi8pqXC4WquWicLpdngjNp+JkB02I0CLPvuNMy7ZkNYI8pyseC9eAwxUq\nLKpTeVQ2FhRhgv/YozEMF9RnaTBrcX58MUkjgIv6xdnoXZaOIYmnqZw8As8h6q4z\nuY1srgcf72rO060dUnqsx5R/7U6pJ4TL3HpziLfeCdPsCGDUyQM9arQuTYplIZf0\ndid3d5ztF95ERI0vwTxFdr0yFg2jNpLePxdmFBatBD5acCvqRCrbrQa6nT4mJ8d8\nK0NyjbRUG839RJleTbN3NVL/tUPehmv7b51+ZWYfIvmUbQFi5NFhcPmB7jEH6BdU\nIv17q7ISmM9uywJJk4jAyjQKSevkBT/Yp/bAVvOwntYnWanTC8Jfugmt6hl5ojoZ\nXF7rtMYxrfrNk93j8P0MMhgfbo+feV1P/6oQTgHNzLt5vSm1YAiuwn1B+C4yIgUm\n8jU2c5Lov7ggd+ayU0hQSpUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYlP3/W7LSL/NlACS3AJ3gskKphHO\nbijTY/d9ATSB00p/VIhQx01XY25Wu1xE+8b8Lgxepn2jyxePEmcNsrb1uw==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-services-regions-sovereignwebsite",
+    "fingerprint": "sha256:84d37c39e335b7f4",
+    "signing_fingerprint": "sha256:678eeadb08dc76dc"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
