@@ -4,7 +4,7 @@ Portugal by region, song 14 (episode 16 of "Fresh From the Blocks"). Made on 16 
 
 - **Song:** https://suno.com/song/75248980-0013-4fcd-ad7d-5d7d7437e870 (public since 16 Dec 2026)
 - **Place:** Cabo de São Vicente, at the south-western tip of the Algarve near Sagres, and Lisbon, where the story ends.
-- **Tradition:** Lisbon fado, here sung by a man (UNESCO says fado is sung by a solo singer, male or female): one voice, the Portuguese guitar answering each line, an acoustic guitar and, in this song, a bass. Fado is the music of the city where the relics came to rest.
+- **Tradition:** Lisbon fado, here sung by a man (UNESCO says fado is sung by a solo singer, male or female): one voice, the Portuguese guitar answering each line, an acoustic guitar and a bass (UNESCO: in recent decades the accompaniment has grown to "two Portuguese guitars, a guitar and a bass guitar"). Fado is the music of the city where the relics came to rest.
 - **Length:** 204 s. Model: Suno v6.
 
 ## The story

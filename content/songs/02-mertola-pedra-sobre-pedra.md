@@ -3,7 +3,7 @@
 Portugal by region, song 2 (episode 14 of "Fresh From the Blocks"). Made on 12 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Dinis, 12 Dec: "great".
 
 - **Song:** https://suno.com/song/901164ab-e5b3-42b4-a76c-0a9069566bb5 (public since 15 Dec 2026)
-- **Second take, equally good:** Suno a769152c (not linked here until it is confirmed public)
+- **Second take, equally good:** a769152c (private on Suno; not published)
 - **Place:** Mértola, Baixo Alentejo, southern Portugal, on a hill above the river Guadiana.
 - **Tradition:** cante alentejano, the unaccompanied group singing of the Alentejo (UNESCO Intangible Cultural Heritage of Humanity, 2014).
 - **Length:** 109 s (second take 133 s). Model: Suno v6.
