@@ -18,3 +18,4 @@ The list the page is built from. Public: yes only when Dinis has made the song p
 | 12 | [Os Caretos de Podence](songs/12-podence-os-caretos-de-podence.md) | Podence, Trás-os-Montes | village song, gaita-de-foles, bombo, caixa, cow bells | https://suno.com/song/0bdec2ea-16c3-4e21-a451-96b8adbe1ca6 | yes |
 | 13 | [A Capela dos Ossos](songs/13-evora-a-capela-dos-ossos.md) | Évora, Alentejo | cante alentejano, men's group | https://suno.com/song/ff507849-0ff4-4a1d-b298-4b87808d6f1d | yes |
 | 14 | [Os Corvos de São Vicente](songs/14-cabo-de-sao-vicente-os-corvos.md) | Cabo de São Vicente and Lisbon | Lisbon fado, male voice | https://suno.com/song/75248980-0013-4fcd-ad7d-5d7d7437e870 | yes |
+| 15 | [A Batalha da Salga](songs/15-terceira-a-batalha-da-salga.md) | Terceira, Azores | cantoria ao desafio, viola da terra | https://suno.com/song/b1975eb3-2726-463f-be07-3a9b27ec910d | yes |
