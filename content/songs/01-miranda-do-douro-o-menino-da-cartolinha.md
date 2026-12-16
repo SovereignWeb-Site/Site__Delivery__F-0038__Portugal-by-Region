@@ -1,6 +1,6 @@
 # O Menino da Cartolinha (Miranda do Douro)
 
-Portugal by region, song 1 (episode 14 of "Fresh From the Blocks"). Made on 12 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Dinis, 12 Dec: "great".
+Portugal by region, song 1 (episode 14 of "Fresh From the Blocks"). Made on 12 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno.
 
 - **Song:** https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f (public since 15 Dec 2026)
 - **Place:** Miranda do Douro, Terra de Miranda, Trás-os-Montes, north-east Portugal, on the cliffs above the river Douro at the border with Spain.
