@@ -4,7 +4,7 @@ Portugal by region, song 12 (episode 16 of "Fresh From the Blocks"). Made on 16 
 
 - **Song:** https://suno.com/song/0bdec2ea-16c3-4e21-a451-96b8adbe1ca6 (public since 16 Dec 2026)
 - **Place:** Podence, a village in the municipality of Macedo de Cavaleiros, Trás-os-Montes.
-- **Music:** a village song in the manner of Trás-os-Montes: the gaita-de-foles (the region's bagpipe), bombo and caixa, with cow bells. Note: the UNESCO nomination file says the caretos dance to bands that normally include drums and bagpipes ("tambores e gaitas de foles"); the bombo and caixa by name are the region's instruments, chosen for the song.
+- **Music:** a village song in the manner of Trás-os-Montes: the gaita-de-foles (the region's bagpipe), bombo and caixa, with cow bells. Note: the UNESCO nomination file says the caretos dance to bands that normally include drums and bagpipes ("tambores e gaitas de foles"); the bombo and caixa by name are the song's choice.
 - **Length:** 130 s. Model: Suno v6.
 - **Honest note:** this is the weakest-sounding song of the series so far. Suno's listening tool gave it 3 of 5 for tradition: the bagpipe, cow bells and the solo and group singing are there, but so are a drum kit and a keyboard behind them. Six takes in three generations all came out folk-rock or folk-pop; this one is the closest and is complete.
 

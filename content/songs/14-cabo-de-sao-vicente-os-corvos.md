@@ -3,13 +3,13 @@
 Portugal by region, song 14 (episode 16 of "Fresh From the Blocks"). Made on 16 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a web search on 16 December 2026 and then checked against the opened pages the same day (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/75248980-0013-4fcd-ad7d-5d7d7437e870 (public since 16 Dec 2026)
-- **Place:** Cabo de São Vicente, at the south-western tip of the Algarve near Sagres, and Lisbon, where the story ends.
+- **Place:** Sagres, where the legend brings the saint ashore (the song sets the landing at Cabo de São Vicente), and Lisbon, where the story ends.
 - **Tradition:** Lisbon fado, here sung by a man (UNESCO says fado is sung by a solo singer, male or female): one voice, the Portuguese guitar answering each line, an acoustic guitar and a bass (UNESCO: in recent decades the accompaniment has grown to "two Portuguese guitars, a guitar and a bass guitar"). Fado is the music of the city where the relics came to rest.
 - **Length:** 204 s. Model: Suno v6.
 
 ## The story
 
-This is a legend, and the song tells it as one ("dizem que", "they say"). Saint Vincent, martyred in Valencia, is said to have been carried in a boat that came ashore near Sagres, by the cape that now bears his name. The tradition says that King Afonso Henriques promised to bring the relics to Lisbon if he took the city, which he did in 1147 (a scholarly article on the cult of Saint Vincent doubts the official account of the king's part). The relics came to Lisbon in 1173, and two ravens are said to have watched over the ship all the way. The ship and the ravens already appear on the city's seals in 1233, and they are still on Lisbon's flag and coat of arms. Saint Vincent was the city's patron saint until 1981, according to Visit Lisboa (DN says Saint Anthony has been the principal patron since the 1980s), and the relics are in Lisbon Cathedral (the Sé).
+This is a legend, and the song tells it as one ("dizem que", "they say"). Saint Vincent, martyred in Valencia, is said to have been carried in a boat that came ashore near Sagres. A tradition, given by DN, says that King Afonso Henriques promised to bring the relics to Lisbon if he took the city, which he did in 1147; a scholarly article on the cult of Saint Vincent does not mention the promise and, on a close reading of the official account itself, doubts that the initiative came from the king. The relics came to Lisbon in 1173, and two ravens are said to have watched over the ship all the way. The ship and the ravens already appear on a city seal of 1233 and a chapter seal of 1255, and they are still on Lisbon's flag and coat of arms. Saint Vincent was the city's patron saint until 1981, according to Visit Lisboa (DN says Saint Anthony has been the principal patron since the 1980s), and the relics are in Lisbon Cathedral (the Sé).
 
 ## The lyric (written for this song, in quadras)
 
@@ -22,7 +22,7 @@ This is a legend, and the song tells it as one ("dizem que", "they say"). Saint 
 | Mil cento e setenta e três, / Cumpriu-se a promessa real; / Dois corvos seguiram a nau / Do Cabo até ao Tejo afinal. | In eleven seventy-three / the royal promise was kept; / two ravens followed the ship / from the Cape all the way to the Tagus. |
 | Hoje na Sé de Lisboa / Descansa quem tanto viajou; / E a cidade leva no peito / A barca que ao Tejo chegou. | Today in Lisbon Cathedral / rests the one who travelled so far; / and the city bears on its breast / the boat that reached the Tagus. |
 
-Lyric note: the second verse, in which the ravens guard the martyr's body on the ground, is legend that the sources checked do not give: they tie the ravens to the voyage to Lisbon. The king's promise in the fourth verse is a tradition, not established fact; a scholarly article doubts the official account.
+Lyric note: the second verse, in which the ravens guard the martyr's body on the ground, is legend that the sources checked do not give: they tie the ravens to the voyage to Lisbon. The king's promise in the fourth verse is a tradition, given only by DN, not established fact; a scholarly article doubts that the initiative came from the king. The first verse sets the landing at Cabo de São Vicente; the sources opened name Sagres.
 
 ## How it was made
 
@@ -39,7 +39,7 @@ Lyric note: the second verse, in which the ravens guard the martyr's body on the
 - Visit Lisboa, Uma barca e dois corvos: São Vicente, o antigo padroeiro de Lisboa (patron until 1981; the ravens and the boat; the relics in the Sé): https://www.visitlisboa.com/pt-pt/artigos/uma-barca-e-dois-corvos-sao-vicente-o-antigo-padroeiro-de-lisboa
 - Google Arts and Culture, Lisboa, the City of St. Vincent: Exploring the Symbols: https://artsandculture.google.com/story/OwXR_LK1EH0X9A
 - DN, Quem é o padroeiro de Lisboa (the body ashore at Sagres; the promise and 1147; 1173; Saint Anthony principal patron since the 1980s): https://www.dn.pt/local/quem-e-o-padroeiro-de-lisboa-o-popular-santo-antonio-ou-o-discreto-sao-vicente-16502919.html
-- Article on the cult of Saint Vincent in Lisbon (the tradition of the king's promise and doubts about the official account; the 1233 seals with the boat and the ravens; the relics in the cathedral): https://dialnet.unirioja.es/descarga/articulo/4060260.pdf
+- Article on the cult of Saint Vincent in Lisbon (doubts, from the official account itself, that the initiative came from the king; a city seal of 1233 and a chapter seal of 1255 with the boat and the ravens; the relics in the cathedral): https://dialnet.unirioja.es/descarga/articulo/4060260.pdf
 - Academic article on the medieval accounts of the relics (further reading; could not be opened in the 16 Dec check): https://core.ac.uk/download/157639855.pdf
 - Fado, UNESCO (inscribed 2011; a solo singer, male or female; the acoustic guitar and the Portuguese guitar): https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563
 

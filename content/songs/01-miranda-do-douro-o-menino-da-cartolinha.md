@@ -3,7 +3,7 @@
 Portugal by region, song 1 (episode 14 of "Fresh From the Blocks"). Made on 12 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno.
 
 - **Song:** https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f (public since 15 Dec 2026)
-- **Place:** Miranda do Douro, Terra de Miranda, Trás-os-Montes, north-east Portugal, on the cliffs above the river Douro at the border with Spain.
+- **Place:** Miranda do Douro, Terra de Miranda, Trás-os-Montes, north-east Portugal.
 - **Tradition:** the bagpipe music of Terra de Miranda (the gaita de foles, a bagpipe, with a small drum and the bombo, a bass drum), the music of the Pauliteiros stick dance.
 - **Length:** 171.5 s. Model: Suno v6.
 
@@ -11,7 +11,9 @@ Portugal by region, song 1 (episode 14 of "Fresh From the Blocks"). Made on 12 D
 
 Miranda do Douro keeps, in its cathedral (the Sé), a small statue of the Christ Child dressed as a gentleman, with a top hat: the **Menino Jesus da Cartolinha**, "the little Christ Child of the top hat".
 
-The town tells why, and the versions differ. In the one given by Infopédia (seen only in a search excerpt; the page could not be opened in the 16 December check), in a battle between the people of Miranda and the Spanish the defenders were exhausted and hungry; a boy in a top hat appeared among them and gave them courage. When they went to look for him, he was gone, and the people cried "milagre foi o Menino Jesus!": the miracle was the Christ Child. So they carved a statuette of a boy with a top hat on his head. In the version on a local history blog, the figure who inspired the resistance and the driving out of the invaders was a young nobleman who appeared on the walls, not a child.
+The town tells why, and the versions differ. In the version on a local history blog, which we have read, the figure who inspired the resistance against the invaders and their driving out was "um jovem fidalgo cavaleiro, surgido nas muralhas": a young nobleman and horseman who appeared on the walls.
+
+A second version, the one the song follows, could not be confirmed: it comes from an Infopédia entry seen only in a search excerpt (the page, like the Património Cultural and CETAPS pages on the statue, could not be opened in the 16 December check). In that version, in a battle between the people of Miranda and the Spanish, a boy in a top hat appeared among the defenders and gave them courage; when they went to look for him, he was gone, and the people cried "milagre foi o Menino Jesus!": the miracle was the Christ Child. So they carved a statuette of a boy with a top hat on his head.
 
 The statue still goes out into the streets: on the Day of Kings (Epiphany, 6 January) the Menino Jesus da Cartolinha takes part in the procession.
 
@@ -33,7 +35,7 @@ In the Terra de Miranda the bagpipe (gaita de foles), with a small drum and a bi
 | No Dia de Reis sai à rua / O Menino em procissão, / E a gaita e o bombo tocam / Com Miranda no coração. | On the Day of Kings he goes out / in procession through the streets, / and the bagpipe and the bass drum play / with Miranda in their heart. |
 | **Final:** Ó Menino da Cartolinha! | **End:** O little Child of the top hat! |
 
-Lyric note: the lyric follows the version with a boy in a top hat, which comes from Infopédia's entry as seen in a search excerpt; the local blog's version has a young nobleman on the walls instead. "Fome e frio" (hunger and cold) is partly the song's image: the sources speak of hunger and exhaustion, not cold. The miracle itself is legend, told as the town tells it.
+Lyric note: the lyric follows the version with a boy in a top hat, the cry "milagre foi o Menino Jesus!" and the statuette, which comes only from Infopédia's entry as seen in a search excerpt and is unconfirmed; the opened local blog has a young nobleman on the walls instead. The hunger, the cold and the exhaustion of the defenders ("fome e frio", "já cansados", "sem pão") are the song's images: no opened source gives them. The miracle itself is legend.
 
 ## How it was made
 

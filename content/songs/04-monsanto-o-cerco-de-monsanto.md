@@ -3,13 +3,13 @@
 Portugal by region, song 4 (episode 14 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/cfa05b23-a0ad-4502-b27a-de8d70a0988f (public since 15 Dec 2026)
-- **Place:** Monsanto, Idanha-a-Nova, Beira Baixa, a granite village on a hill near the border with Spain.
+- **Place:** Monsanto, Idanha-a-Nova, Beira Baixa, a granite village on a hill.
 - **Tradition:** the women's singing of the Beira Baixa with the adufe, a square frame drum of skin sewn over a wooden frame with rattles inside, traditionally a women's instrument there.
 - **Length:** 136 s. Model: Suno v6.
 
 ## The story
 
-Monsanto tells of a long siege of its castle. The defenders were starving, so they fed their last wheat to a calf and threw it from the walls (or rolled it down the slope). The besiegers, seeing an animal so well fed, believed the village still had plenty and gave up. Who the besiegers were, no one agrees: Romans in one account, Moors or Romans in another, Castilians on the municipal tourism page; no source gives a year. The village still remembers it at the Festa das Cruzes on 3 May: women carry pots of flowers on their heads up to the castle, singing with their adufes, and throw the pots from the top, a sign of plenty in memory of the siege. The marafonas, cloth dolls made at festival time, are believed to protect houses from thunderstorms. In 1938 Monsanto won a national contest as "the most Portuguese village in Portugal"; its prize, a silver cockerel, stands in replica on the clock tower.
+Monsanto tells of a siege of its castle. The defenders were starving, so they fed their last wheat to a calf and threw it from the walls (or rolled it down the slope). The besiegers, seeing an animal so well fed, believed the village still had plenty and gave up. Who the besiegers were, no one agrees: Romans in one account, Moors or Romans in another, Castilians on the municipal tourism page; no source gives a year. The village still remembers it at the Festa das Cruzes on 3 May: women carry pots of flowers on their heads up to the castle, singing with their adufes, and throw the pots from the top, a sign of plenty in memory of the siege. The marafonas, cloth dolls made at festival time, are believed to protect houses from thunderstorms. In 1938 Monsanto won a national contest as "the most Portuguese village in Portugal"; its prize, a silver cockerel, stands in replica on the clock tower.
 
 ## The music, and why
 

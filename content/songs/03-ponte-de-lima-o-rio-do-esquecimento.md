@@ -51,7 +51,7 @@ First read through a web search on 12 December 2026, then checked against the op
 - Paço de Lanheses, "The Lethes and the River Passage": https://pacodelanheses.com/the-history/the-legends/the-lethes-and-the-river-passage
 - Xataka, on the Romans' fear of a river that stole memory: https://www.xataka.com.br/diversos/os-romanos-conquistaram-mundo-na-galicia-encontraram-seu-maior-medo-um-rio-que-lhes-roubava-a-memoria
 - Lima River: https://en.wikipedia.org/wiki/Lima_river
-- Clube Travel, the statue of Decius Brutus in Ponte de Lima (unveiled in 2009): https://www.clubetravel.com.br/statue_of_decius_brutus_ponte_de_lima_viana_do_castelo_10775_en.html
+- Clube Travel, the statue of Decius Brutus in Ponte de Lima (unveiled in 2009): https://en.clubetravel.com/visitar/estatua-de-decius-brutus-ponte-de-lima-20843
 - Município de Vila Verde, "Danças e cantares" (the Minho ensemble: concertinas, viola braguesa, ferrinhos, cavaquinhos, bombo): https://www.cm-vilaverde.pt/visitar/cultura/patrimonio-imaterial/dancas-e-cantares/?lang=en
 - Smithsonian Folkways, "Portugal: Festas in Minho" (further reading; could not be opened in the 16 Dec check): https://folkways.si.edu/portugal-festas-in-minho/world/music/album/smithsonian
 - UTAD thesis on the Encontros de Concertinas e Cantares ao Desafio at the Feiras Novas of Ponte de Lima: https://repositorio.utad.pt/bitstream/10348/2130/1/MsC_jcnserapicos.pdf

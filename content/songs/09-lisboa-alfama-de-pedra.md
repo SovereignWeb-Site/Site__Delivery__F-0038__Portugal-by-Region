@@ -9,7 +9,7 @@ Portugal by region, song 9 (episode 15 of "Fresh From the Blocks"). Made on 15 D
 
 ## The story
 
-On the morning of 1 November 1755, All Saints' Day, a great earthquake struck Lisbon, at about 9:40, in three distinct shocks. Candles lit for All Saints' Day in homes and churches were knocked over and started fires that raged through the city for about five days. Some forty minutes after the shaking, a tsunami came up the Tagus over the harbour and the lower town. About three quarters of Lisbon lay in ruins. Alfama, on the hill between the castle and the river, largely survived; the sources do not say why. Its medieval maze of narrow streets and small squares is still there.
+On the morning of 1 November 1755, All Saints' Day, a great earthquake struck Lisbon, at about 9:40. Candles lit for All Saints' Day in homes and churches were knocked over and started fires that raged through the city for about five days. Some forty minutes after the shaking, a tsunami came up the Tagus over the harbour and the lower town. About three quarters of Lisbon lay in ruins. Alfama, on the hill between the castle and the river, largely survived; the sources do not say why. Its maze of narrow streets and small squares is still there.
 
 ## The music, and why
 
@@ -26,7 +26,7 @@ UNESCO describes fado as sung in small "fado houses" and by associations in Lisb
 | Mas tu, nascida na rocha, / Com o castelo por guarda, / Ficaste com as tuas ruas, / Teus becos e a tua escada. | But you, born on the rock, / with the castle as your guard, / kept your streets, / your alleys and your stairs. |
 | Hoje quem sobe a Alfama / Pisa as pedras de outrora; / E canta o fado baixinho / Por quem morreu naquela hora. | Today whoever climbs Alfama / treads the stones of long ago; / and sings fado softly / for those who died in that hour. |
 
-Lyric note: "the fountain" in the refrain ("tu guardaste a fonte", you kept the fountain) is an image: Alfama's name is usually traced to the Arabic for hot springs or baths. "Nascida na rocha" (born on the rock) is imagery too: no source opened in the check says Alfama stands on solid rock or that this is why it survived. "As igrejas estavam cheias de velas" (the churches were full of candles) goes beyond the sources, which say only that candles lit in homes and churches were knocked over.
+Lyric note: "the fountain" in the refrain ("tu guardaste a fonte", you kept the fountain) is an image: Alfama's name is usually traced to the Arabic for hot springs or baths. "Nascida na rocha" (born on the rock) is imagery too: no source opened in the check says Alfama stands on solid rock or that this is why it survived. "As igrejas estavam cheias de velas" (the churches were full of candles) goes beyond the sources, which say only that candles lit in homes and churches were knocked over. "Tremeu a terra três vezes" (the earth shook three times) rests on a Lisbon tourism page that gave three main shocks but could not be opened again in a later check, so it is unconfirmed.
 
 ## How it was made
 
@@ -39,9 +39,8 @@ Lyric note: "the fountain" in the refrain ("tu guardaste a fonte", you kept the 
 
 ## Sources
 
-- 1755 Lisbon earthquake: https://en.wikipedia.org/wiki/1755_Lisbon_earthquake
+- 1755 Lisbon earthquake (the time; the candles lit in homes and churches for All Saints' Day, knocked over): https://en.wikipedia.org/wiki/1755_Lisbon_earthquake
 - Alfama: https://en.wikipedia.org/wiki/Alfama
-- Lisbon tourism, the 1755 earthquake (the time, the three shocks, the candles, Alfama's medieval streets surviving): https://www.lisbontourism.org/1755-lisbon-earthquake/
 - Scientific American, history of geology blog, "November 1, 1755: The earthquake of Lisbon" (the fire raging for five days; three quarters of the city in ruins): https://www.scientificamerican.com/blog/history-of-geology/november-1-1755-the-earthquake-of-lisbon-wraith-of-god-or-natural-disaster/
 - Historical reconstruction of the 1755 earthquake and tsunami in downtown Lisbon, Journal of Marine Science and Engineering (2019) (further reading; could not be opened in the 16 Dec check): https://estudogeral.uc.pt/bitstream/10316/107124/1/The-historical-reconstruction-of-the-1755-earthquake-and-tsunami-in-downtown-Lisbon-PortugalJournal-of-Marine-Science-and-Engineering.pdf
 - Fado, UNESCO (inscribed 2011; fado houses; the wire-strung acoustic guitar, the Portuguese guitar and, in recent decades, a bass guitar): https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563

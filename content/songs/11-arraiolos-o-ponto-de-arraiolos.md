@@ -3,13 +3,13 @@
 Portugal by region, song 11 (episode 16 of "Fresh From the Blocks"). Made on 16 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a web search on 16 December 2026 and then checked against the opened pages the same day (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/7dcc2419-2069-45f2-add1-fa55ea145af3 (public since 16 Dec 2026)
-- **Place:** Arraiolos, a hill town in the Alto Alentejo, north of Évora.
+- **Place:** Arraiolos, in the district of Évora, Alentejo.
 - **Tradition:** cante alentejano (on UNESCO's list of the intangible heritage of humanity since 2014), here by a women's group: unaccompanied, a solo voice (the ponto) starts each verse, a high voice (the alto) rises above, and the group answers in polyphony.
 - **Length:** 140 s. Model: Suno v6.
 
 ## The story
 
-Arraiolos gives its name to an embroidered rug: wool stitched in an oblique cross stitch (the ponto de Arraiolos) on a woven base. A document of 1598 already shows rugs being made in Arraiolos; the oldest rugs that survive are given to the first third of the seventeenth century, and a 2007 study examined two of the old rugs in the Museu Nacional Machado de Castro. The eighteenth century was the golden age of the rugs' domestic production, with a decline from its end. The town has since filed a candidacy, through Portugal's national commission for UNESCO, for the making of the rugs to be recognised as intangible heritage; it is a candidacy, not yet an inscription. Where the technique came from is not certain: a similar stitch is known in the Iberian Peninsula from the twelfth century.
+Arraiolos gives its name to an embroidered rug: wool stitched in an oblique cross stitch (the ponto de Arraiolos) on a woven base; the University of Évora thesis has the rugs made "sobre tela de linho, estopa, grossaria, ou canhamaço", on linen, tow, coarse cloth or hemp canvas. A document of 1598 already shows rugs being made in Arraiolos; the oldest rugs that survive are given to the first third of the seventeenth century, and a 2007 study examined two of the old rugs in the Museu Nacional Machado de Castro. The eighteenth century was the golden age of the rugs' domestic production, with a decline from its end. The town has since filed a candidacy, through Portugal's national commission for UNESCO, for the making of the rugs to be recognised as intangible heritage; it is a candidacy, not yet an inscription. Where the technique came from is not certain: a similar stitch is known in the Iberian Peninsula from the twelfth century.
 
 ## The music, and why
 
@@ -25,7 +25,7 @@ The rugs are made stitch by stitch by embroiderers (the RTP report speaks of the
 | Vem a lã dos rebanhos / Que pastam no montado; / Tinge-se de azul e de amarelo, / E de vermelho encarnado. | The wool comes from the flocks / that graze in the cork-oak pastures; / it is dyed blue and yellow, / and crimson red. |
 | No século dezoito a vila / Mandava tapetes ao país; / Foi a terra do bordado, / É o que a história diz. | In the eighteenth century the town / sent rugs across the country; / it was the land of embroidery, / so history says. |
 
-Lyric note: "lã com linho" (wool on linen) is the lyric's image: the sources say only that the wool is stitched on a woven base. "No século dezoito a vila / Mandava tapetes ao país" (in the eighteenth century the town sent rugs across the country) is not confirmed: the sources opened say only that the eighteenth century was the golden age of the rugs' domestic production. The colours and the cork-oak pastures are images, not from the sources below. The rhyme "devagar / nascer" is a near rhyme.
+Lyric note: "lã com linho" (wool on linen) fits the thesis, which names linen ("tela de linho") as one of the bases the wool is stitched on. "No século dezoito a vila / Mandava tapetes ao país" (in the eighteenth century the town sent rugs across the country) is not confirmed: the sources opened say only that the eighteenth century was the golden age of the rugs' domestic production. The colours and the cork-oak pastures are images, not from the sources below. The rhyme "devagar / nascer" is a near rhyme.
 
 ## How it was made
 

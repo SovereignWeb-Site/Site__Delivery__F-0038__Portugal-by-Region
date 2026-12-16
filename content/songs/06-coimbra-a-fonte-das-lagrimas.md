@@ -3,13 +3,13 @@
 Portugal by region, song 6 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/2aaa4dee-26c5-4bbb-816a-42d5ac6e57bd (public since 15 Dec 2026)
-- **Place:** Coimbra, the Quinta das Lágrimas below the Santa Clara convent.
+- **Place:** Coimbra, the Quinta das Lágrimas, whose land bordered the enclosure of the Santa Clara convent.
 - **Tradition:** fado de Coimbra, the night serenade of the students: a male voice, the Coimbra guitar (longer and tuned a tone lower than the Lisbon guitar, with a teardrop ornament on its head) and a classical guitar.
 - **Length:** 223 s. Model: Suno v6.
 
 ## The story
 
-In 1326 Queen Isabel, the Rainha Santa, had an aqueduct built from two springs on an estate of the monks of Santa Cruz to bring water to the Santa Clara convent; about thirty years later the fountain where they met was already called the Fonte dos Amores. On 7 January 1355 Inês de Castro was killed in Coimbra on the orders of King Afonso IV. Camões told her death in Os Lusíadas (Canto III), and a reading of his verse gave a second spring, the Fonte Nova, its name: the Fonte das Lágrimas, the fountain of tears, by the early eighteenth century. People say the red marks in its stone bed are Inês's blood. In 1831 a writer recorded a popular cult of the fountain: when its owners walled it off, the walls were found knocked down the next day.
+In 1326 Queen Isabel (D. Isabel de Aragão) had an aqueduct built from two springs on an estate of the monks of Santa Cruz to bring water to the Santa Clara convent; about thirty years later the fountain where they met was already called the Fonte dos Amores. On 7 January 1355 Inês de Castro was killed in Coimbra on the orders of King Afonso IV. Camões told her death in Os Lusíadas (Canto III), and a reading of his verse gave a second spring, the Fonte Nova, its name: the Fonte das Lágrimas, the fountain of tears, by the early eighteenth century. People say the red marks in its stone bed are Inês's blood. In 1831 a writer recorded a popular cult of the fountain: when its owners walled it off, the walls were found knocked down the next day.
 
 ## The music, and why
 
@@ -25,6 +25,8 @@ Coimbra fado is sung at night by students and former students in academic dress,
 | **Refrão:** Ó fonte das Lágrimas, / Chora por Inês, chora; / Coimbra, à luz da lua, / Canta por ela agora. | **Refrain:** O fountain of tears, / weep for Inês, weep; / Coimbra, by the light of the moon, / sings for her now. |
 | Foi Camões quem a chorou / Nos versos dos Lusíadas, / E a fonte nova, anos depois, / Chamou-se a das Lágrimas. | It was Camões who mourned her / in the verses of the Lusíadas, / and the new fountain, years later, / was named the fountain of tears. |
 | Quiseram fechar a fonte / Com muros os seus senhores; / No outro dia estava no chão, / Que a fonte é dos amores. | Its owners tried to close the fountain / with walls; / the next day they lay on the ground, / for the fountain belongs to love. |
+
+Lyric note: the lyric calls Queen Isabel "a Rainha Santa" (the Saint Queen); the source opened in the check names her D. Isabel de Aragão and does not use that title.
 
 ## How it was made
 

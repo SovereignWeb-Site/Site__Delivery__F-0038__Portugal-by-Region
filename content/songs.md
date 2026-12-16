@@ -1,6 +1,6 @@
 # Songs
 
-The list the page is built from. Public: yes only when Dinis has made the song public on Suno (as cl-8.suno's README records it, Site__Agent__Suno 912830d).
+The list the page is built from. Public: yes only when Dinis has made the song public on Suno (as cl-8.suno's README records it, Site__Agent__Suno af86299).
 
 | # | Song | Place | Tradition | Suno | Public |
 |---|---|---|---|---|---|

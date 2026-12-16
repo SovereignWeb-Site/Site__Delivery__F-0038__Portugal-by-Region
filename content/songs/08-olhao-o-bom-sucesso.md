@@ -4,7 +4,7 @@ Portugal by region, song 8 (episode 15 of "Fresh From the Blocks"). Made on 15 D
 
 - **Song:** https://suno.com/song/85ab0870-73c3-42e2-8aba-11e158f1f8a1 (public since 15 Dec 2026)
 - **Place:** Olhão, a fishing town on the Ria Formosa, Algarve.
-- **Tradition:** the corridinho of the Algarve, a fast couples' round dance led by the accordion (which reached the Algarve in the late 19th century), with stamping footwork.
+- **Tradition:** the corridinho of the Algarve, a couples' round dance led by the accordion (which reached the Algarve in the late 19th century).
 - **Length:** 176 s. Model: Suno v6.
 
 ## The story
@@ -13,7 +13,7 @@ In June 1808, during the feast of Santo António, the people of Olhão rose agai
 
 ## The music, and why
 
-The corridinho has been called "a expressão máxima das danças populares algarvias", the highest expression of the Algarve's folk dances (Barlavento): couples in a circle, travelling sideways, stamping harder as the music quickens, then turning in place. The running circle is the small boat at sea, and the quickening is the rising.
+The corridinho has been called "a expressão máxima das danças populares algarvias", the highest expression of the Algarve's folk dances (Barlavento). Folclore.pt describes the steps of one form of it, the corridinho of Estremadura ("o 'Corridinho' estremenho"): couples in a circle, travelling sideways, stamping harder as the music quickens, then turning in place. The song borrows that picture: the running circle is the small boat at sea, and the quickening is the rising. The style prompt below asks for a "fast" dance break; the speed is the song's choice, not a sourced fact.
 
 ## The lyric (written for this song, in quadras)
 
@@ -43,7 +43,7 @@ The corridinho has been called "a expressão máxima das danças populares algar
 - Postal do Algarve, Dia da Cidade (16 June, the municipal holiday and the homage to the heroes of 1808): https://postal.pt/cultura/olhao-celebra-dia-da-cidade-com-varias-iniciativas-para-comemorar-expulsao-das-tropas-napoleonicas/
 - Sul Informação (2023), the 16 June holiday (further reading; could not be opened in the 16 Dec check): https://www.sulinformacao.pt/en/2023/06/homenagens-concertos-e-inauguracoes-marcam-o-feriado-municipal-de-olhao/
 - Infopédia, corridinho (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/dicionarios/lingua-portuguesa/corridinho
-- Folclore.PT, corridinho and baile mandado (the circle, the sideways steps, the stamping, the accordion in the late 19th century): https://folclore.pt/corridinho-e-baile-mandado/
+- Folclore.PT, corridinho and baile mandado (the accordion in the late 19th century; the circle, the sideways steps and the stamping, described for the Estremadura corridinho): https://folclore.pt/corridinho-e-baile-mandado/
 - Barlavento, Grupo Folclórico de Faro (2024; the corridinho as "expressão máxima das danças populares algarvias"): https://www.barlavento.pt/grupo-folclorico-de-faro-apresenta-a-sua-historia-em-livro/
 
 Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

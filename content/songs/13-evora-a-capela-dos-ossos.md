@@ -9,7 +9,7 @@ Portugal by region, song 13 (episode 16 of "Fresh From the Blocks"). Made on 16 
 
 ## The story
 
-Franciscan friars of the monastery of São Francisco in Évora made the Capela dos Ossos as a room for meditation on life and death. The church's own leaflet says it was built in the seventeenth century. Its walls and columns are lined with some thousands of human bones and skulls; the sources differ on where they came from: the leaflet says burial grounds tied to the convent, Wikipedia says Évora's medieval cemeteries. Over the door an inscription tells visitors that the bones there are waiting for theirs; Wikipedia gives it in English as "We bones that are here await yours". It is often quoted in Portuguese as "Nós ossos que aqui estamos pelos vossos esperamos", but no page opened in the check confirmed that exact wording, so treat it as unconfirmed.
+Franciscan friars of the monastery of São Francisco in Évora made the Capela dos Ossos as a room for meditation on life and death. The church's own leaflet says it was built in the seventeenth century. Its walls and columns are lined with some thousands of human bones and skulls; the sources differ on where they came from: the leaflet says burial grounds tied to the convent; Wikipedia says they "came from ordinary people who were buried in Évora's medieval cemeteries". Over the door an inscription tells visitors that the bones there are waiting for theirs; Wikipedia gives it in English as "We bones that are here await yours". It is often quoted in Portuguese as "Nós ossos que aqui estamos pelos vossos esperamos", but no page opened in the check confirmed that exact wording, so treat it as unconfirmed.
 
 ## The music, and why
 
@@ -25,7 +25,7 @@ Cante is the Alentejo's own music, sung without instruments; sung slowly and gra
 | Paredes inteiras de ossos, / Colunas de caveiras em fila; / Quem entra baixa a cabeça / E a alma fica tranquila. | Whole walls of bones, / columns of skulls in rows; / whoever enters bows their head / and the soul grows calm. |
 | Por cima da porta, uma frase / Diz a quem passa a entrar: / Que os ossos que ali estão / Pelos nossos hão de esperar. | Above the door, a sentence / tells whoever walks in: / that the bones that lie there / will wait for ours. |
 
-Lyric note: the lyric paraphrases the inscription and does not quote it. "Dos velhos cemitérios da cidade, / Gente simples como eu" (from the old cemeteries of the city, simple people like me) follows one account: the church's leaflet says the bones came from burial grounds tied to the convent, and no opened source says who the dead were.
+Lyric note: the lyric paraphrases the inscription and does not quote it. "Dos velhos cemitérios da cidade, / Gente simples como eu" (from the old cemeteries of the city, simple people like me) follows Wikipedia, which says the bones came from ordinary people buried in Évora's medieval cemeteries; the church's leaflet says instead that they came from burial grounds tied to the convent.
 
 ## How it was made
 
@@ -38,7 +38,7 @@ Lyric note: the lyric paraphrases the inscription and does not quote it. "Dos ve
 
 ## Sources
 
-- Capela dos Ossos: https://en.wikipedia.org/wiki/Capela_dos_Ossos
+- Capela dos Ossos (the bones of ordinary people from Évora's medieval cemeteries; the inscription in English): https://en.wikipedia.org/wiki/Capela_dos_Ossos
 - Infopédia, Capela dos Ossos (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/$capela-dos-ossos
 - Igreja de São Francisco, Évora, visitor leaflet (the seventeenth century, the reflection on life's transience, bones from the convent's burial grounds): https://igrejadesaofrancisco.pt/igreja/wp-content/uploads/2020/08/isf-folheto-PT-net-.pdf
 - World History Encyclopedia, Capela dos Ossos (further reading; could not be opened in the 16 Dec check): https://www.worldhistory.org/image/11863/capela-dos-ossos-evora-portugal/
