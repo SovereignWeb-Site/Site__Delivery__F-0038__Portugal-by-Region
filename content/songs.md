@@ -20,3 +20,5 @@ The list the page is built from. Public: yes only when Dinis has made the song p
 | 14 | [Os Corvos de São Vicente](songs/14-cabo-de-sao-vicente-os-corvos.md) | Cabo de São Vicente and Lisbon | Lisbon fado, male voice | https://suno.com/song/75248980-0013-4fcd-ad7d-5d7d7437e870 | yes |
 | 15 | [A Batalha da Salga](songs/15-terceira-a-batalha-da-salga.md) | Terceira, Azores | cantoria ao desafio, viola da terra | https://suno.com/song/b1975eb3-2726-463f-be07-3a9b27ec910d | yes |
 | 16 | [A Lenda de D. Ramiro](songs/16-almourol-a-lenda-de-d-ramiro.md) | Almourol, Ribatejo | ballad with Portuguese guitar (Ribatejo fandango idea) | https://suno.com/song/99fd7ded-1c39-4d72-9309-8bab0275686e | yes |
+| 17 | [A Marca do Pai](songs/17-povoa-de-varzim-a-marca-do-pai.md) | Póvoa de Varzim | men's voices, cavaquinho, viola braguesa | https://suno.com/song/15cfe469-518a-443b-ae33-7b0fcdbdea20 | yes |
+| 18 | [A Pedra de Espanca](songs/18-castro-verde-a-pedra-de-espanca.md) | Castro Verde, Baixo Alentejo | in the manner of the cante ao baldão, viola campaniça | https://suno.com/song/af802c25-a06b-4b2a-954a-4d435ce73c76 | yes |
